@@ -4,7 +4,7 @@ Written with VMU931 User Guide 1.3 and firmware 1.0.1.
 
 There are two calibration procedures for VMU931:
 - bias calibration command documented in the manual (X and Y axes)
-- undocumented magnetometer calibration (essential for Z axis)
+- undocumented magnetometer calibration (essential for Z axis, "heading")
 
 ### Calibration command
 
@@ -27,7 +27,7 @@ As of firmware 1.01:
 
 So you have to repeat it every time you power on the device.
 
-Without magnetometer calibration the device drifts more than 100 degrees per hour!
+Without magnetometer calibration the device drifts more than 100 degrees per hour on Z axis ("heading")!
 
 ## Experiment
 
