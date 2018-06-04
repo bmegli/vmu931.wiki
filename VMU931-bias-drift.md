@@ -45,6 +45,14 @@ Scaled for degrees per hour
 
 ## Methodology
 
+Shell instructions to collect data
+
+```bash
+./vmu931-estimate-bias /dev/ttyACM0 60 > bias.csv
+./vmu931-calibrate /dev/ttyACM0
+./vmu931-estimate-bias /dev/ttyACM0 60 > calibration_and_bias.csv
+```
+
 R code used for the plots
 
 ```R
